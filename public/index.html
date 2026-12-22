@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>공부 노트 → AI 퀴즈</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>공부 노트 → AI 퀴즈</h1>
+    <nav>
+      <a href="index.html" class="active">AI 퀴즈</a>
+      <a href="records.html">나의 학습 기록</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="form-row">
+        <label for="subject">과목</label>
+        <select id="subject">
+          <option value="">과목을 선택하세요</option>
+          <option value="국어">국어</option>
+          <option value="영어">영어</option>
+          <option value="수학">수학</option>
+          <option value="과학">과학</option>
+          <option value="사회">사회</option>
+        </select>
+        <p id="subject-error" class="field-error" hidden></p>
+      </div>
+
+      <div class="form-row">
+        <label for="note">공부한 내용 (1,000자 이내)</label>
+        <textarea id="note" rows="10" maxlength="1000" placeholder="공부한 내용을 입력하세요"></textarea>
+        <div class="field-meta">
+          <p id="note-error" class="field-error" hidden></p>
+          <span id="note-count">0 / 1,000자</span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label for="count">문항 수 (3~5)</label>
+        <input id="count" type="number" min="3" max="5" value="3" />
+        <p id="count-error" class="field-error" hidden></p>
+      </div>
+
+      <button type="button" id="submit" class="btn-primary">문항 만들기</button>
+      <div id="status" class="status" role="status"></div>
+    </section>
+
+    <section class="card">
+      <h2>결과</h2>
+      <div id="result" class="result-area"></div>
+      <button type="button" id="save-records" class="btn-primary" hidden>기록에 저장</button>
+      <div id="save-status" class="status" role="status"></div>
+    </section>
+  </main>
+  <script src="Quiz.js"></script>
+</body>
+</html>

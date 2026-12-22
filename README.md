@@ -18,6 +18,11 @@
    - `GROQ_API_KEY`, `GROQ_MODEL`, `SUPABASE_URL`, `SUPABASE_KEY`
 2. `node server.js` 실행 후 http://localhost:3001 에 접속합니다.
 
+## 배포 (Vercel)
+- GitHub 저장소와 연결되어 `main`에 푸시하면 자동으로 다시 배포됩니다.
+- `vercel.json`으로 `public/`을 화면으로, `api/`를 서버 함수로 배포합니다.
+- 환경변수 `GROQ_API_KEY`, `GROQ_MODEL`, `SUPABASE_URL`, `SUPABASE_KEY`는 Vercel 프로젝트 설정에만 등록합니다.
+
 ## 주의
 - 실습 데이터에는 개인정보를 넣지 않습니다.
 - 노트 내용은 AI 서비스(Groq)로 전송됩니다.

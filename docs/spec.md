@@ -37,3 +37,7 @@
 과목을 고르면 그 과목만, 만든 날짜 순으로 보인다
 ## 이번에 안 만드는 것
 로그인, 점수 통계, 문항 수정
+
+# 배포
+- 배포 주소: https://ai-study-app-black.vercel.app
+- 저장소: https://github.com/parkhongeun0617-design/ai-study-app
